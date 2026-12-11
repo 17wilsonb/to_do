@@ -1,16 +1,24 @@
 {
   "name": "template",
   "version": "1.0.0",
-  "description": "",
+  "description": "To-Do List",
+  "keywords": [],
+  "homepage": "https://github.com/17wilsonb/to_do#readme",
+  "bugs": {
+    "url": "https://github.com/17wilsonb/to_do/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/17wilsonb/to_do.git"
+  },
+  "license": "ISC",
+  "author": "Brett Wilson",
+  "type": "module",
   "main": "src/index.js",
   "scripts": {
     "dev": "webpack serve --open --config webpack.dev.js",
     "build": "webpack --config webpack.prod.js"
   },
-  "keywords": [],
-  "author": "Brett Wilson",
-  "license": "ISC",
-  "type": "module",
   "devDependencies": {
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.1",
